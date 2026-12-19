@@ -1,0 +1,71 @@
+{
+  "region": "attica",
+  "pulled": "2026-12-19 18:32",
+  "reports": 98,
+  "species": ["albopictus", "albopictus_cretinus"],
+  "reports_by_species": {
+    "albopictus": 89,
+    "albopictus_cretinus": 9
+  },
+  "first_day": "2020-05-11",
+  "last_day": "2026-09-12",
+  "by_year": [
+    {
+      "year": 2020,
+      "species": "albopictus",
+      "reports": 3
+    },
+    {
+      "year": 2020,
+      "species": "albopictus_cretinus",
+      "reports": 1
+    },
+    {
+      "year": 2021,
+      "species": "albopictus",
+      "reports": 5
+    },
+    {
+      "year": 2022,
+      "species": "albopictus",
+      "reports": 2
+    },
+    {
+      "year": 2023,
+      "species": "albopictus",
+      "reports": 34
+    },
+    {
+      "year": 2024,
+      "species": "albopictus",
+      "reports": 25
+    },
+    {
+      "year": 2024,
+      "species": "albopictus_cretinus",
+      "reports": 8
+    },
+    {
+      "year": 2025,
+      "species": "albopictus",
+      "reports": 8
+    },
+    {
+      "year": 2026,
+      "species": "albopictus",
+      "reports": 12
+    }
+  ],
+  "area": {
+    "name": "Attica",
+    "outline": "data/geo/area.geojson",
+    "centre": {
+      "lat": 37.9838,
+      "lon": 23.7275
+    },
+    "radius_km": 60
+  },
+  "digits": 3,
+  "rule": "Reports whose final identification is by Mosquito Alert's experts, or by its AI with high confidence, published by Mosquito Alert; positions rounded to three decimals of a degree (about 100 m).",
+  "source": "Mosquito Alert (https://www.mosquitoalert.com)"
+}
