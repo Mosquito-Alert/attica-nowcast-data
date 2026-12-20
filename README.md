@@ -26,17 +26,24 @@ digits; the archive keeps them as published.
 | `data/series_citywide.csv` | The estimates of every day as first published: the expected catch of one smart trap (`smart_trap_catch_mean`), with its 90% interval (`_q05`, `_q95`), and the day each was published (`issue_date`). The days before the site's first run were estimated by that run. |
 | `data/provisional_citywide.csv` | The provisional days of the newest issue: the days after the last day of the series, up to the day of publication, with the same columns. Replaced every morning. |
 | `data/hourly_citywide.csv` | The hourly forecast of the newest issue: the expected catch of one smart trap in each hour of the day of publication and the six days after it, with its 90% interval, from that morning's ECMWF forecast (IFS) adjusted to ERA5-Land. Each row is an hour, given by its start in UTC (`time_utc`) and in Athens (`date`, `hour`); `latest.json` gives each day's sunrise, sunset and total. Replaced every morning. |
+| `data/series_cells_YYYY.csv` | The squares of the site's map, one file a year: for each day and each of ERA5-Land's weather cells (`cell`; squares of 0.1°, about 10 km across), the expected catch of one smart trap placed there (`smart_trap_catch_mean`, with its 90% interval, `_q05`, `_q95`), from that cell's weather alone, with the model of the daily estimates, and whether an input of the day went beyond the weather the model was fitted on and was held at the edge of what it has seen (`held`). Computed again every morning for every day, with that morning's model, and not kept in the archive. |
+| `data/provisional_cells.csv` | The same for the provisional days of the newest issue. Replaced every morning. |
+| `data/geo/cells.geojson` | The shapes of the squares: each cell's land within Attica's outline, with the cell's name and grid point (`cell`, `latitude`, `longitude`). On the coast, land in a cell that ERA5-Land counts as sea goes to the nearest cell; Aegina, Spetses and Dokos, and a few smaller islands or parts of them, are too far from any cell and have no square. |
+| `data/cells.json` | The squares at a glance: how many, the model, the first and last day, the provisional days and the day of the issue. |
+| `data/reports_ma.csv` | The circles of the site's map: the Mosquito Alert reports of the tiger mosquito from Attica, with those that could be placed only in the *Ae. albopictus*/*cretinus* group, whose final identification is by Mosquito Alert's experts or by its AI with high confidence: the day, the position rounded to three decimals of a degree (about 100 m), the species and the source. `data/reports_ma.json` counts them. Updated every day. |
 | `data/runs.csv` | One line for each morning's run: when it started and what it did. |
 | `data/latest.json` | The newest issue at a glance. |
 | `archive/as_issued/YYYY/MM/DD/` | Every morning's issue exactly as published, never revised: the new days of the series, the provisional days, the hourly forecast (`hourly_citywide.csv`, and `hourly_days.csv` with each day's sunrise, sunset and total), the run's record (the newest data of each source and the model's summary) and checksums (`SHA256SUMS`). On a morning when the weather record has not advanced, no day enters the series. |
 
-Each day's estimate is kept as it was first published: later data do not revise it. That makes it possible to
-check the nowcasts against what happened with exactly what was known each morning.
+Each day's estimate in the series is kept as it was first published: later data do not revise it. That makes it
+possible to check the nowcasts against what happened with exactly what was known each morning.
 
 **Expected catch of one smart trap**: the number of female tiger mosquitoes that one smart trap would catch in a
 day: an average trap of those that feed the model, in a typical year. Each year's own level is left out of the
 estimates, as in the article, because it cannot be known while the season is in progress, and so are the
-differences between traps.
+differences between traps. The squares of the map give the same estimate with each cell's weather: from square to
+square it changes only with the weather, so they show how the weather favours the mosquito from place to place,
+not where it lives.
 
 ## Licence
 
