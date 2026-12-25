@@ -1,0 +1,62 @@
+{
+  "region": "attica",
+  "tier": "T1",
+  "issue_date": "2026-12-25",
+  "asof": "2026-12-18",
+  "started": "2026-12-25 08:25:11",
+  "inputs": {
+    "weather": "2026-12-18",
+    "smart_traps": "2026-12-18",
+    "mosquito_alert_reports": "2026-12-25"
+  },
+  "weather": {
+    "source": "ERA5-Land (Copernicus Climate Data Store, point time series): 2 m temperature and dewpoint, 10 m wind; ECMWF IFS (Open-Meteo) for the provisional days and the hours",
+    "points": [
+      {
+        "latitude": 38,
+        "longitude": 23.6
+      },
+      {
+        "latitude": 38,
+        "longitude": 23.7
+      },
+      {
+        "latitude": 38,
+        "longitude": 23.8
+      },
+      {
+        "latitude": 37.9,
+        "longitude": 23.8
+      }
+    ],
+    "cells": null,
+    "last_hour_utc": "2026-12-18 23:00",
+    "correction": {
+      "first_day": "2026-12-05",
+      "last_day": "2026-12-18"
+    },
+    "forecast_overlap": {
+      "hours": 48,
+      "t": 0,
+      "d": 0,
+      "w": 0
+    }
+  },
+  "devices": 6,
+  "model": {
+    "type": "smart_trap",
+    "source": null,
+    "trap_hours": 54541,
+    "devices": 6,
+    "nb_size": 1.13929900807494,
+    "fixed": {
+      "(Intercept)": -5.645,
+      "wind_z": -0.007256,
+      "rh_dm_z": -0.1444,
+      "rh_monthly_z": -0.1042
+    }
+  },
+  "new_dates": "2026-12-18",
+  "draws": 200,
+  "notes": "test pulses in fewer than 20 hours a day in the last four weeks (24 device-weeks); 23 of 27 Aedes females in those weeks fell in hours without a pulse and are not used"
+}
