@@ -2,85 +2,85 @@
   "region": "attica",
   "tier": "T1",
   "measures": ["smart_trap_catch"],
-  "issue_date": "2026-12-27",
-  "last_day": "2026-12-20",
+  "issue_date": "2026-12-28",
+  "last_day": "2026-12-21",
   "years": [2025, 2026],
   "inputs": {
-    "weather": "2026-12-20",
-    "smart_traps": "2026-12-20",
-    "mosquito_alert_reports": "2026-12-27"
+    "weather": "2026-12-21",
+    "smart_traps": "2026-12-21",
+    "mosquito_alert_reports": "2026-12-28"
   },
   "city": {
-    "date": "2026-12-27",
-    "smart_trap_catch_mean": 0.03207,
-    "smart_trap_catch_q05": 0.01245,
-    "smart_trap_catch_q95": 0.06604
+    "date": "2026-12-28",
+    "smart_trap_catch_mean": 0.02664,
+    "smart_trap_catch_q05": 0.01208,
+    "smart_trap_catch_q95": 0.07461
   },
   "provisional": {
-    "first_day": "2026-12-21",
-    "last_day": "2026-12-27",
+    "first_day": "2026-12-22",
+    "last_day": "2026-12-28",
     "days": 7,
     "weather": "ECMWF IFS (Open-Meteo), corrected towards the weather record"
   },
   "hourly": {
-    "first_hour_utc": "2026-12-26T22:00Z",
-    "last_hour_utc": "2027-01-02T21:00Z",
+    "first_hour_utc": "2026-12-27T22:00Z",
+    "last_hour_utc": "2027-01-03T21:00Z",
     "days": [
-      {
-        "date": "2026-12-27",
-        "sunrise_utc": "2026-12-27T05:41Z",
-        "sunset_utc": "2026-12-27T15:13Z",
-        "smart_trap_catch_mean": 0.0317,
-        "smart_trap_catch_q05": 0.0123,
-        "smart_trap_catch_q95": 0.06513
-      },
       {
         "date": "2026-12-28",
         "sunrise_utc": "2026-12-28T05:41Z",
         "sunset_utc": "2026-12-28T15:13Z",
-        "smart_trap_catch_mean": 0.02263,
-        "smart_trap_catch_q05": 0.008916,
-        "smart_trap_catch_q95": 0.0494
+        "smart_trap_catch_mean": 0.02658,
+        "smart_trap_catch_q05": 0.01206,
+        "smart_trap_catch_q95": 0.07442
       },
       {
         "date": "2026-12-29",
         "sunrise_utc": "2026-12-29T05:41Z",
         "sunset_utc": "2026-12-29T15:14Z",
-        "smart_trap_catch_mean": 0.03958,
-        "smart_trap_catch_q05": 0.01604,
-        "smart_trap_catch_q95": 0.0895
+        "smart_trap_catch_mean": 0.04142,
+        "smart_trap_catch_q05": 0.01961,
+        "smart_trap_catch_q95": 0.1138
       },
       {
         "date": "2026-12-30",
         "sunrise_utc": "2026-12-30T05:41Z",
         "sunset_utc": "2026-12-30T15:15Z",
-        "smart_trap_catch_mean": 0.03467,
-        "smart_trap_catch_q05": 0.01437,
-        "smart_trap_catch_q95": 0.08023
+        "smart_trap_catch_mean": 0.03445,
+        "smart_trap_catch_q05": 0.01594,
+        "smart_trap_catch_q95": 0.08996
       },
       {
         "date": "2026-12-31",
         "sunrise_utc": "2026-12-31T05:42Z",
         "sunset_utc": "2026-12-31T15:16Z",
-        "smart_trap_catch_mean": 0.03703,
-        "smart_trap_catch_q05": 0.01533,
-        "smart_trap_catch_q95": 0.08253
+        "smart_trap_catch_mean": 0.03525,
+        "smart_trap_catch_q05": 0.01613,
+        "smart_trap_catch_q95": 0.09421
       },
       {
         "date": "2027-01-01",
         "sunrise_utc": "2027-01-01T05:42Z",
         "sunset_utc": "2027-01-01T15:16Z",
-        "smart_trap_catch_mean": 0.05102,
-        "smart_trap_catch_q05": 0.01958,
-        "smart_trap_catch_q95": 0.1071
+        "smart_trap_catch_mean": 0.04608,
+        "smart_trap_catch_q05": 0.02132,
+        "smart_trap_catch_q95": 0.1263
       },
       {
         "date": "2027-01-02",
         "sunrise_utc": "2027-01-02T05:42Z",
         "sunset_utc": "2027-01-02T15:17Z",
-        "smart_trap_catch_mean": 0.06914,
-        "smart_trap_catch_q05": 0.0259,
-        "smart_trap_catch_q95": 0.1553
+        "smart_trap_catch_mean": 0.05376,
+        "smart_trap_catch_q05": 0.02422,
+        "smart_trap_catch_q95": 0.1421
+      },
+      {
+        "date": "2027-01-03",
+        "sunrise_utc": "2027-01-03T05:42Z",
+        "sunset_utc": "2027-01-03T15:18Z",
+        "smart_trap_catch_mean": 0.05039,
+        "smart_trap_catch_q05": 0.02173,
+        "smart_trap_catch_q95": 0.135
       }
     ],
     "measure": "expected catch of one smart trap per hour"
