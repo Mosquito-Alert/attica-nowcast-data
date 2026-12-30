@@ -1,6 +1,6 @@
 # Attica mosquito nowcast: data
 
-Daily estimates of the activity of the tiger mosquito (*Aedes albopictus*) in Attica, for the region as a whole,
+Daily estimates of the activity of *Aedes* mosquitoes in Attica, for the region as a whole,
 from the smart traps of the Benaki Phytopathological Institute and the weather. This repository holds every
 estimate published by the site [labs.mosquitoalert.com/attica-nowcast](https://labs.mosquitoalert.com/attica-nowcast/),
 and is updated every morning. The site's own code is in
@@ -38,8 +38,9 @@ digits; the archive keeps them as published.
 Each day's estimate in the series is kept as it was first published: later data do not revise it. That makes it
 possible to check the nowcasts against what happened with exactly what was known each morning.
 
-**Expected catch of one smart trap**: the number of female tiger mosquitoes that one smart trap would catch in a
-day: an average trap of those that feed the model, in a typical year. Each year's own level is left out of the
+**Expected catch of one smart trap**: the number of female *Aedes* mosquitoes that one smart trap would catch in a
+day: an average trap of those that feed the model, in a typical year. The traps tell *Aedes* from *Culex*, but not one
+*Aedes* species from another. Each year's own level is left out of the
 estimates, as in the article, because it cannot be known while the season is in progress, and so are the
 differences between traps. The squares of the map give the same estimate with each cell's weather: from square to
 square it changes only with the weather, so they show the weather's effect on the expected catch from place to
