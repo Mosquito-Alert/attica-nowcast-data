@@ -2,85 +2,85 @@
   "region": "attica",
   "tier": "T1",
   "measures": ["smart_trap_catch"],
-  "issue_date": "2026-12-30",
-  "last_day": "2026-12-23",
+  "issue_date": "2026-12-31",
+  "last_day": "2026-12-24",
   "years": [2025, 2026],
   "inputs": {
-    "weather": "2026-12-23",
-    "smart_traps": "2026-12-23",
-    "mosquito_alert_reports": "2026-12-30"
+    "weather": "2026-12-24",
+    "smart_traps": "2026-12-24",
+    "mosquito_alert_reports": "2026-12-31"
   },
   "city": {
-    "date": "2026-12-30",
-    "smart_trap_catch_mean": 0.03819,
-    "smart_trap_catch_q05": 0.01431,
-    "smart_trap_catch_q95": 0.0841
+    "date": "2026-12-31",
+    "smart_trap_catch_mean": 0.04442,
+    "smart_trap_catch_q05": 0.0172,
+    "smart_trap_catch_q95": 0.1043
   },
   "provisional": {
-    "first_day": "2026-12-24",
-    "last_day": "2026-12-30",
+    "first_day": "2026-12-25",
+    "last_day": "2026-12-31",
     "days": 7,
     "weather": "ECMWF IFS (Open-Meteo), corrected towards the weather record"
   },
   "hourly": {
-    "first_hour_utc": "2026-12-29T22:00Z",
-    "last_hour_utc": "2027-01-05T21:00Z",
+    "first_hour_utc": "2026-12-30T22:00Z",
+    "last_hour_utc": "2027-01-06T21:00Z",
     "days": [
-      {
-        "date": "2026-12-30",
-        "sunrise_utc": "2026-12-30T05:41Z",
-        "sunset_utc": "2026-12-30T15:15Z",
-        "smart_trap_catch_mean": 0.03799,
-        "smart_trap_catch_q05": 0.01421,
-        "smart_trap_catch_q95": 0.08352
-      },
       {
         "date": "2026-12-31",
         "sunrise_utc": "2026-12-31T05:42Z",
         "sunset_utc": "2026-12-31T15:16Z",
-        "smart_trap_catch_mean": 0.04331,
-        "smart_trap_catch_q05": 0.01636,
-        "smart_trap_catch_q95": 0.09683
+        "smart_trap_catch_mean": 0.0438,
+        "smart_trap_catch_q05": 0.0169,
+        "smart_trap_catch_q95": 0.1033
       },
       {
         "date": "2027-01-01",
         "sunrise_utc": "2027-01-01T05:42Z",
         "sunset_utc": "2027-01-01T15:16Z",
-        "smart_trap_catch_mean": 0.04537,
-        "smart_trap_catch_q05": 0.01678,
-        "smart_trap_catch_q95": 0.1013
+        "smart_trap_catch_mean": 0.04836,
+        "smart_trap_catch_q05": 0.01843,
+        "smart_trap_catch_q95": 0.1181
       },
       {
         "date": "2027-01-02",
         "sunrise_utc": "2027-01-02T05:42Z",
         "sunset_utc": "2027-01-02T15:17Z",
-        "smart_trap_catch_mean": 0.05331,
+        "smart_trap_catch_mean": 0.05423,
         "smart_trap_catch_q05": 0.02066,
-        "smart_trap_catch_q95": 0.1202
+        "smart_trap_catch_q95": 0.1412
       },
       {
         "date": "2027-01-03",
         "sunrise_utc": "2027-01-03T05:42Z",
         "sunset_utc": "2027-01-03T15:18Z",
-        "smart_trap_catch_mean": 0.05971,
-        "smart_trap_catch_q05": 0.02238,
-        "smart_trap_catch_q95": 0.1367
+        "smart_trap_catch_mean": 0.05939,
+        "smart_trap_catch_q05": 0.02367,
+        "smart_trap_catch_q95": 0.1534
       },
       {
         "date": "2027-01-04",
         "sunrise_utc": "2027-01-04T05:42Z",
         "sunset_utc": "2027-01-04T15:19Z",
-        "smart_trap_catch_mean": 0.06534,
-        "smart_trap_catch_q05": 0.02474,
-        "smart_trap_catch_q95": 0.1626
+        "smart_trap_catch_mean": 0.0584,
+        "smart_trap_catch_q05": 0.0231,
+        "smart_trap_catch_q95": 0.1439
       },
       {
         "date": "2027-01-05",
         "sunrise_utc": "2027-01-05T05:42Z",
         "sunset_utc": "2027-01-05T15:20Z",
-        "smart_trap_catch_mean": 0.03263,
-        "smart_trap_catch_q05": 0.01185,
-        "smart_trap_catch_q95": 0.07875
+        "smart_trap_catch_mean": 0.03009,
+        "smart_trap_catch_q05": 0.01097,
+        "smart_trap_catch_q95": 0.07696
+      },
+      {
+        "date": "2027-01-06",
+        "sunrise_utc": "2027-01-06T05:42Z",
+        "sunset_utc": "2027-01-06T15:20Z",
+        "smart_trap_catch_mean": 0.01892,
+        "smart_trap_catch_q05": 0.006697,
+        "smart_trap_catch_q95": 0.05075
       }
     ],
     "measure": "expected catch of one smart trap per hour"

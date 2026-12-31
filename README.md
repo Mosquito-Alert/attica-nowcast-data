@@ -8,7 +8,7 @@ and is updated every morning. The site's own code is in
 still being built, and the files below may change.
 
 The estimates come from the smart-trap model of the article *Nowcasting, Hindcasting, and Forecasting Urban Vector
-Mosquitoes for Public Health Decision-Making* (Palmer et al., submitted), developed for Barcelona. Every morning the
+Mosquitoes for Public Health Decision-Making* (Palmer et al., [preprint](https://doi.org/10.64898/2026.12.19.775505)), developed for Barcelona. Every morning the
 model is fitted again to every hour the Institute's traps have worked since September 2025, with the hourly
 ERA5-Land weather record of the Athens basin. The estimates end about six days before the day they are published,
 as the weather record does. The days after that, up to the day of publication, are given as provisional estimates,
@@ -57,7 +57,7 @@ model (ECMWF, CC BY 4.0), from [Open-Meteo](https://open-meteo.com/) (CC BY 4.0)
 ## How to cite
 
 Palmer JRB, Eritja R, Sanpera-Calbet I, Montalvo T, Encarnação J, Michaelakis A, Molina I, Bartumeus F.
-Nowcasting, Hindcasting, and Forecasting Urban Vector Mosquitoes for Public Health Decision-Making. Submitted.
+Nowcasting, Hindcasting, and Forecasting Urban Vector Mosquitoes for Public Health Decision-Making. Preprint, bioRxiv: [doi:10.64898/2026.12.19.775505](https://doi.org/10.64898/2026.12.19.775505).
 Code: [doi:10.5281/zenodo.24609858](https://doi.org/10.5281/zenodo.24609858).
 
 ## Funding
